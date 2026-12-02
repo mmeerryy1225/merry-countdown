@@ -1,0 +1,40 @@
+{
+  "dday": 10,
+  "date": "12.15",
+  "weekday": "화",
+  "cover": "크리스마스카드를 쓰는데<br><em>손글씨</em>가 너무 오랜만이다.",
+  "cover_note": "내 글씨 원래 이랬나 😳",
+  "scene_title": "카드 쓰는 밤",
+  "scene_note": "삐뚤빼뚤해도<br>마음은 진심 ✍️",
+  "scene": {
+    "type": "photo",
+    "photos": [
+      {
+        "emoji": "💌",
+        "bg": "#ffd6e5",
+        "caption": "카드 5장 구매"
+      },
+      {
+        "emoji": "🗑️",
+        "bg": "#fff6b8",
+        "caption": "망친 카드 3장"
+      }
+    ]
+  },
+  "bgm": {
+    "title": "The Christmas Song",
+    "artist": "Nat King Cole",
+    "year": 1946,
+    "reason": "꾹꾹 눌러 쓴<br><em>따뜻한 인사</em> 같은 노래."
+  },
+  "mission": {
+    "todo": [
+      "카드 한 장 써서 직접 주기",
+      "글씨 삐뚤어도 그냥 주기"
+    ],
+    "cta": "올해 카드 주고 싶은 친구,<br><em>여기 태그</em> 👇"
+  },
+  "merryhood_line": "카드 건네는 자리,<br><em>연말 파티</em>면 더 좋고요 💌",
+  "caption": "D-10 · 손글씨 너무 오랜만 💌\n삐뚤빼뚤해도 직접 쓴 카드가 제일 좋아요. 올해는 한 장만이라도!\n카드 주고 싶은 친구 태그 👇",
+  "tags": "#D10 #크리스마스카드"
+}

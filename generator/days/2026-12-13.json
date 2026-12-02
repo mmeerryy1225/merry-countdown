@@ -1,0 +1,60 @@
+{
+  "dday": 12,
+  "date": "12.13",
+  "weekday": "일",
+  "cover": "연말 홈파티<br><em>음식 메뉴</em> 투표 중.<br>3일째 결론이 안 난다.",
+  "cover_note": "결국 '다 시키자' 나옴 🙋",
+  "scene_title": "메뉴 투표 3일째",
+  "scene_note": "1등 메뉴로<br>오늘 끝낸다 ✍️",
+  "scene": {
+    "type": "list",
+    "style": "vote",
+    "title": "홈파티 메뉴 투표",
+    "sub": "7명 참여 · 오늘 밤 마감",
+    "items": [
+      {
+        "text": "치킨 🍗",
+        "right": "3표",
+        "bar": 43,
+        "highlight": true
+      },
+      {
+        "text": "피자 🍕",
+        "right": "2표",
+        "bar": 29
+      },
+      {
+        "text": "떡볶이",
+        "right": "1표",
+        "bar": 14
+      },
+      {
+        "text": "족발·보쌈",
+        "right": "1표",
+        "bar": 14
+      },
+      {
+        "text": "그냥 다 시키자",
+        "right": "0표",
+        "bar": 0,
+        "dim": true
+      }
+    ]
+  },
+  "bgm": {
+    "title": "A Holly Jolly Christmas",
+    "artist": "Burl Ives",
+    "year": 1964,
+    "reason": "메뉴는 몰라도<br><em>즐거운 건 확정.</em>"
+  },
+  "mission": {
+    "todo": [
+      "오늘 밤 메뉴 투표 마감하기",
+      "배달 시간까지 미리 정하기"
+    ],
+    "cta": "투표 안 한 친구,<br><em>태그해서 소환</em> 👇"
+  },
+  "merryhood_line": "메뉴 정했으면 장소는<br><em>메리후드</em>로, 예약은 DM 🎉",
+  "caption": "D-12 · 홈파티 메뉴 투표 3일째 🗳️\n치킨이냐 피자냐… 오늘 밤 마감하고 1등으로 가요.\n투표 안 한 친구 태그 👇",
+  "tags": "#D12 #홈파티"
+}

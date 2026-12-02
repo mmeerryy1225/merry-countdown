@@ -1,0 +1,54 @@
+{
+  "dday": 11,
+  "date": "12.14",
+  "weekday": "월",
+  "cover": "올해 회고를 써 보려고<br>앉았다.<br><em>첫 줄부터</em> 막힌다.",
+  "cover_note": "커서만 깜빡깜빡 ⌨️",
+  "scene_title": "회고 1줄째",
+  "scene_note": "잘한 일부터<br>적기로 했다 ✍️",
+  "scene": {
+    "type": "list",
+    "style": "memo",
+    "title": "2026 회고",
+    "sub": "12월 14일 작성 중",
+    "items": [
+      {
+        "text": "올해 한 줄 요약:",
+        "right": "…"
+      },
+      {
+        "text": "잘한 일 ①",
+        "right": "생각 중…"
+      },
+      {
+        "text": "잘한 일 ②",
+        "right": "…"
+      },
+      {
+        "text": "아쉬운 일",
+        "right": "너무 많음",
+        "dim": true
+      },
+      {
+        "text": "그래도 수고했다, 나 🫶",
+        "highlight": true
+      }
+    ]
+  },
+  "bgm": {
+    "title": "Have Yourself a Merry Little Christmas",
+    "artist": "Judy Garland",
+    "year": 1944,
+    "reason": "거창한 회고 대신<br><em>작게, 다정하게</em> 한 해 마무리."
+  },
+  "mission": {
+    "todo": [
+      "올해 잘한 일 3개 적기",
+      "작은 일도 하나로 쳐 주기"
+    ],
+    "cta": "회고 같이 쓸 친구,<br><em>여기 태그</em> 👇"
+  },
+  "merryhood_line": "한 해 수고한 나에게<br><em>따뜻한 연말</em> 선물하기 ✨",
+  "caption": "D-11 · 올해 회고, 첫 줄부터 막힘 📝\n거창하게 말고 잘한 일 3개만 적어 봐요. 작은 일도 다 쳐 주기!\n회고 같이 쓸 친구 태그 👇",
+  "tags": "#D11 #연말회고"
+}

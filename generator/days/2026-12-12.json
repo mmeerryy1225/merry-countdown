@@ -1,0 +1,40 @@
+{
+  "dday": 13,
+  "date": "12.12",
+  "weekday": "토",
+  "cover": "홍대 거리 크리스마스 분위기<br><em>최고.</em><br>근데 사람도 최고.",
+  "cover_note": "한 발짝도 못 움직임 🫠",
+  "scene_title": "분위기 vs 인파",
+  "scene_note": "트리 사진 한 장에<br>20분 걸림 ✍️",
+  "scene": {
+    "type": "photo",
+    "photos": [
+      {
+        "emoji": "🎄",
+        "bg": "#d6f5b0",
+        "caption": "거리 트리 (예쁨)"
+      },
+      {
+        "emoji": "🚶",
+        "bg": "#ffd6e5",
+        "caption": "트리 앞 인파 (많음)"
+      }
+    ]
+  },
+  "bgm": {
+    "title": "Rockin' Around the Christmas Tree",
+    "artist": "Brenda Lee",
+    "year": 1958,
+    "reason": "트리 주변을 빙글빙글,<br><em>사람 사이도 빙글빙글.</em>"
+  },
+  "mission": {
+    "todo": [
+      "북적이지 않는 우리만의 장소 찾기",
+      "다음 모임은 실내 파티로 정하기"
+    ],
+    "cta": "오늘 홍대에서 길 잃은 친구,<br><em>여기 태그</em> 👇"
+  },
+  "merryhood_line": "홍대 한복판인데 우리끼리만,<br><em>메리후드</em> 예약은 DM 🎄",
+  "caption": "D-13 · 홍대 크리스마스, 분위기도 사람도 최고 🎄\n트리 사진 한 장 찍는 데 20분… 다음엔 우리끼리 조용한 곳에서 놀아요.\n오늘 홍대 간 친구 태그 👇",
+  "tags": "#D13 #홍대"
+}
