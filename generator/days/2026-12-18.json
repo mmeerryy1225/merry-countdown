@@ -1,0 +1,51 @@
+{
+  "dday": 7,
+  "date": "12.18",
+  "weekday": "금",
+  "cover": "<em>일주일</em> 남았다.<br>파티 준비물<br>체크리스트 작성 중.",
+  "cover_note": "쓸수록 늘어나는 리스트 📝",
+  "scene_title": "준비물 점검",
+  "scene_note": "나머지는 친구랑<br>나눠 챙기기 ✍️",
+  "scene": {
+    "type": "list",
+    "style": "checklist",
+    "title": "파티 준비물",
+    "sub": "D-7 · 5개 중 2개 완료",
+    "items": [
+      {
+        "text": "고깔모자 🎉",
+        "checked": true
+      },
+      {
+        "text": "풍선·가랜드 🎈",
+        "checked": true
+      },
+      {
+        "text": "블루투스 스피커 🔊"
+      },
+      {
+        "text": "선물 교환용 선물 🎁",
+        "highlight": true
+      },
+      {
+        "text": "일회용 접시·컵"
+      }
+    ]
+  },
+  "bgm": {
+    "title": "Jingle Bell Rock",
+    "artist": "Bobby Helms",
+    "year": 1957,
+    "reason": "체크 하나 할 때마다<br><em>신나는 준비 모드</em> ON."
+  },
+  "mission": {
+    "todo": [
+      "준비물 체크리스트 친구랑 나누기",
+      "각자 맡은 거 단톡방에 적기"
+    ],
+    "cta": "준비물 같이 챙길 친구,<br><em>여기 태그</em> 👇"
+  },
+  "merryhood_line": "준비물 체크 끝났다면<br>장소는 <em>메리후드</em>, 예약은 DM 🎄",
+  "caption": "D-7 · 파티 준비물 체크리스트 📝\n쓸수록 늘어나는 준비물… 혼자 다 챙기지 말고 친구랑 나눠요.\n준비물 같이 챙길 친구 태그 👇",
+  "tags": "#D7 #파티준비"
+}

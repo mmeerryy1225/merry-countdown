@@ -1,0 +1,57 @@
+{
+  "dday": 2,
+  "date": "12.23",
+  "weekday": "수",
+  "cover": "이브 전날.<br>파티 <em>장보기 리스트</em>가<br>끝이 없다.",
+  "cover_note": "총액 보기 무서움 🫣",
+  "scene_title": "장바구니 폭주",
+  "scene_note": "리스트 공유해서<br>N빵 하기로 ✍️",
+  "scene": {
+    "type": "list",
+    "style": "cart",
+    "title": "장바구니 (5)",
+    "items": [
+      {
+        "text": "케이크 (1호) 🎂",
+        "right": "32,000원",
+        "checked": true
+      },
+      {
+        "text": "탄산수·주스 🥤",
+        "right": "12,900원",
+        "checked": true
+      },
+      {
+        "text": "과자 파티팩",
+        "right": "15,900원",
+        "checked": true
+      },
+      {
+        "text": "고깔모자 10개 🎉",
+        "right": "8,900원",
+        "checked": true
+      },
+      {
+        "text": "그리고 또…",
+        "right": "끝이 없음",
+        "highlight": true
+      }
+    ]
+  },
+  "bgm": {
+    "title": "One More Sleep",
+    "artist": "Leona Lewis",
+    "year": 2013,
+    "reason": "한 밤만 더 자면 이브,<br><em>설렘도 장바구니에.</em>"
+  },
+  "mission": {
+    "todo": [
+      "장보기 리스트 단톡방에 공유하기",
+      "각자 하나씩 사 오기로 정하기"
+    ],
+    "cta": "장보기 같이 갈 친구,<br><em>여기 태그</em> 👇"
+  },
+  "merryhood_line": "장보기는 우리가,<br>장소는 <em>메리후드</em>, 문의는 DM 🎄",
+  "caption": "D-2 · 이브 전날, 장보기 리스트 무한 증식 🛒\n혼자 다 사지 말고 단톡방에 공유해서 나눠요.\n장보기 같이 갈 친구 태그 👇",
+  "tags": "#D2 #파티장보기"
+}

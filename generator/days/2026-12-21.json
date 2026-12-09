@@ -1,0 +1,56 @@
+{
+  "dday": 4,
+  "date": "12.21",
+  "weekday": "월",
+  "cover": "크리스마스 주간.<br><em>연차 쓴 사람</em> vs<br>출근한 사람.",
+  "cover_note": "저는 후자입니다 🫠",
+  "scene_title": "출근 동지 모집",
+  "scene_note": "조용한 사무실도<br>나름 괜찮다 ✍️",
+  "scene": {
+    "type": "chat",
+    "style": "work",
+    "room": "디자인팀 (6)",
+    "messages": [
+      {
+        "divider": "12월 21일 월요일"
+      },
+      {
+        "who": "김 과장",
+        "text": "오늘 출근하신 분?",
+        "time": "오전 9:05"
+      },
+      {
+        "who": "박 대리",
+        "text": "저요… 🙋",
+        "time": "오전 9:06"
+      },
+      {
+        "who": "김 과장",
+        "text": "팀장님은 이번 주 연차시래요",
+        "time": "오전 9:08"
+      },
+      {
+        "me": true,
+        "text": "출근 동지끼리 점심 같이 해요!",
+        "time": "오전 9:10",
+        "unread": 3
+      }
+    ]
+  },
+  "bgm": {
+    "title": "It's the Most Wonderful Time of the Year",
+    "artist": "Andy Williams",
+    "year": 1963,
+    "reason": "출근해도 괜찮아,<br><em>제일 멋진 주간</em>이니까."
+  },
+  "mission": {
+    "todo": [
+      "출근한 나에게 작은 선물 주기",
+      "퇴근길 케이크 한 조각 사기"
+    ],
+    "cta": "오늘 같이 출근한 동료,<br><em>여기 태그</em> 👇"
+  },
+  "merryhood_line": "출근한 나도<br><em>연말 기분</em>은 내도 돼요 ✨",
+  "caption": "D-4 · 크리스마스 주간, 연차 vs 출근 💼\n출근한 사람끼리는 더 끈끈해지는 법. 오늘은 나에게 작은 선물 하나!\n같이 출근한 동료 태그 👇",
+  "tags": "#D4 #크리스마스주간"
+}

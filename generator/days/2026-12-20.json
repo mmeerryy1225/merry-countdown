@@ -1,0 +1,40 @@
+{
+  "dday": 5,
+  "date": "12.20",
+  "weekday": "일",
+  "cover": "선물 포장하다가<br><em>테이프</em>가 다 떨어졌다.",
+  "cover_note": "남은 선물은 4개 😇",
+  "scene_title": "포장 중단 사태",
+  "scene_note": "리본으로 묶으면<br>된다고 한다 ✍️",
+  "scene": {
+    "type": "photo",
+    "photos": [
+      {
+        "emoji": "🎁",
+        "bg": "#ffd6e5",
+        "caption": "포장 완료 3개"
+      },
+      {
+        "emoji": "✂️",
+        "bg": "#fff6b8",
+        "caption": "테이프 (텅 빔)"
+      }
+    ]
+  },
+  "bgm": {
+    "title": "Underneath the Tree",
+    "artist": "Kelly Clarkson",
+    "year": 2013,
+    "reason": "트리 아래 놓을 선물,<br><em>포장은 조금 서툴러도.</em>"
+  },
+  "mission": {
+    "todo": [
+      "포장 다 끝낸 선물 인증하기",
+      "테이프는 넉넉히 사 두기"
+    ],
+    "cta": "포장하다 테이프 떨어진 친구,<br><em>여기 태그</em> 👇"
+  },
+  "merryhood_line": "포장 끝낸 선물은<br><em>연말 파티</em>에서 짠 🎁",
+  "caption": "D-5 · 선물 포장 중 테이프 품절 🎁\n남은 선물은 리본으로 묶어 버리기… 포장 다 끝낸 선물 인증해 주세요!\n포장 동지 태그 👇",
+  "tags": "#D5 #선물포장"
+}
